@@ -1,4 +1,5 @@
 - Unit tests
+- Travis integration
 - Languages to try out soon:
   - Rust
   - Elixir
