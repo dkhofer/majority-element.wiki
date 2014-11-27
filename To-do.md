@@ -1,0 +1,9 @@
+- Unit tests
+- Languages to try out soon:
+  - Rust
+  - Elixir
+  - C
+  - Java
+  - Clojure
+  - Scala
+  - Julia maybe
