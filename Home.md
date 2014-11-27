@@ -46,3 +46,8 @@ This is incredibly unscientific and a very basic test to boot.  The goal is for 
 ## What's the deal with the "small input file" for Haskell and Swift?
 
 I wasn't able to find a way to read from a file in Swift when compiled to an OS X binary (I guess it's possible as an iOS binary).  Haskell seems to have trouble parsing the medium-sized file (~7MB).  I like Haskell but I don't love it, so I probably won't debug it, but if someone knows what's going on I'd happily accept a fix.
+
+## Please
+
+If I am abusing a language, or there's a faster way to do something, let me know.
+
