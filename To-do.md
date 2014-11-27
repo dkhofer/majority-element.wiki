@@ -8,3 +8,5 @@
   - Clojure
   - Scala
   - Julia maybe
+  - Python
+
