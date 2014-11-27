@@ -2,8 +2,8 @@ Welcome to the majority-element wiki!
 
 To build and run:
 
-```make```
+`make`
 
 To clear out the binaries:
 
-```make clean```
+`make clean`
