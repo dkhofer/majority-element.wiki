@@ -22,26 +22,7 @@ This is incredibly unscientific and a very basic test to boot.  The goal is for 
 
 ## That said, recent output
 
-> Crystal  
-> 0.533736801147  
->   
-> Go  
-> 0.700959587097  
->   
-> Ruby  
-> 1.73941590786  
->   
-> Swift (compiled, small input file)  
-> 0.0226361989975  
->   
-> Swift (interpreted, small input file)  
-> 0.719298696518  
->   
-> Haskell (compiled, small input file)  
-> 0.0104475975037  
->   
-> Haskell (interpreted, small input file)  
-> 0.27503964901  
+https://travis-ci.org/dahofer/majority-element/builds/70553560
 
 ## What's the deal with the "small input file" for Haskell and Swift?
 
