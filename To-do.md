@@ -1,11 +1,11 @@
 - Unit tests
-- Travis integration
 - Languages to try out soon:
+  - Clojure
+  - Common Lisp
   - Rust
   - Elixir
   - C
   - Java
-  - Clojure
   - Scala
   - Julia maybe
   - Python
